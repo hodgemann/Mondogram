@@ -27,9 +27,14 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parent / "data"
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
 SLANG = DATA / "bawdy-candidates.txt"
 AZ = "abcdefghijklmnopqrstuvwxyz"
+
+
+def program_version() -> str:
+    return (ROOT / "VERSION").read_text(encoding="utf-8").strip()
 
 
 def letters(text: str) -> Counter:
@@ -134,6 +139,9 @@ def cmd_slang(phrase: str, path: Path) -> int:
 
 
 def main(argv: list[str]) -> int:
+    if argv == ["--version"]:
+        print(f"Mondogram {program_version()}")
+        return 0
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="cmd", required=True)
 

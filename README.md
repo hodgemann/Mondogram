@@ -1,4 +1,4 @@
-# Mondogram
+# Mondogram 1.0.0
 
 Writes grammatical sentences using exactly the letters in a phrase. Checks a finished sentence against that phrase.
 
@@ -7,6 +7,7 @@ A sentence is exact when its letters match the phrase and the text contains noth
 Python 3 and the standard library. From the checkout:
 
 ```bash
+python3 anagram_check.py --version
 python3 anagram_check.py inventory "Open weight models are free speech"
 python3 anagram_check.py check "Open weight models are free speech" \
   --sentence "Gene peed while the professor came" --spaces
