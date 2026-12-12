@@ -1,6 +1,6 @@
 # Mondogram
 
-One checker for sentences that spend exactly the letters of a phrase.
+Anagram sentences, exact to the letter.
 
 A sentence is exact when its letters match the phrase and the text contains nothing but letters and spaces. Spaces may be retied into different words. `--spaces` also requires the same space count as the phrase.
 
